@@ -1,0 +1,1 @@
+# 2026-08-19-ai-browser-agents-safe-for-small-business-images
